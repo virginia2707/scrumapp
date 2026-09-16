@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mon gestionnaire de tâches</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="app">
+    <header class="app-header">
+      <h1>Mon gestionnaire de tâches</h1>
+      <p class="subtitle">Suivez vos tâches quotidiennes simplement</p>
+    </header>
+
+    <section class="add-task">
+      <form id="task-form">
+        <input
+          type="text"
+          id="task-title"
+          placeholder="Titre de la tâche..."
+          maxlength="120"
+          required
+        >
+        <select id="task-priority">
+          <option value="basse">Priorité basse</option>
+          <option value="moyenne" selected>Priorité moyenne</option>
+          <option value="haute">Priorité haute</option>
+        </select>
+        <button type="submit">Ajouter</button>
+      </form>
+    </section>
+
+    <section class="task-list-section">
+      <ul id="task-list"></ul>
+      <p id="empty-message" class="empty-message" hidden>
+        Aucune tâche pour le moment. Ajoutez-en une ci-dessus !
+      </p>
+    </section>
+  </div>
+
+  <script src="js/app.js"></script>
+</body>
+</html>
