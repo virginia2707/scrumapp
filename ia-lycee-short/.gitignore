@@ -1,0 +1,5 @@
+node_modules/
+voice/*.onnx
+out/*
+!out/Le_livre_qui_n_existait_pas.mp4
+*.whl
